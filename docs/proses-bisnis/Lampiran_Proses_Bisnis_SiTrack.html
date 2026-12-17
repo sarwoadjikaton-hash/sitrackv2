@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lampiran II & III Proses Bisnis Aplikasi SiTrack</title>
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 11pt;
+    color: #000;
+    margin: 24px 36px;
+    line-height: 1.35;
+  }
+  h2, h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 22px;
+    margin-bottom: 8px;
+  }
+  .lampiran-header {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+  }
+  .lampiran-header td {
+    border: none;
+    vertical-align: top;
+    font-size: 11pt;
+  }
+  table.doc-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.5pt;
+  }
+  table.doc-table th, table.doc-table td {
+    border: 1px solid #000;
+    padding: 6px 8px;
+    vertical-align: middle;
+  }
+  table.doc-table th {
+    background-color: #f2f4f8;
+    text-align: center;
+    font-weight: bold;
+  }
+  table.doc-table tr.col-numbers td {
+    text-align: center;
+    font-weight: bold;
+    background-color: #fafafa;
+    padding: 3px;
+  }
+  td.no-col {
+    width: 38px;
+    text-align: center;
+  }
+  td.kegiatan-col {
+    width: 28%;
+  }
+  td.flowchart-col {
+    width: 360px;
+    padding: 0 !important;
+    text-align: center;
+    vertical-align: top;
+  }
+  td.flowchart-col img {
+    width: 360px;
+    display: block;
+    margin: 0 auto;
+  }
+  td.ket-col {
+    width: 30%;
+  }
+  .ttd-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    margin-bottom: 36px;
+  }
+  .ttd-table td {
+    border: none;
+    font-size: 11pt;
+  }
+  @media print {
+    .page-break { page-break-before: always; }
+  }
+</style>
+</head>
+<body>
+
+<table class="lampiran-header">
+  <tr>
+    <td style="width: 55%;"></td>
+    <td style="width: 45%;">
+      Lampiran II Nota Dinas Kepala Biro Umum<br>
+      Nomor &nbsp;&nbsp;&nbsp;: ${nomor_naskah}<br>
+      Tanggal : 18 November 2026
+    </td>
+  </tr>
+</table>
+
+<h3>Matriks Identifikasi Layanan SiTrack</h3>
+
+<table class="doc-table">
+  <thead>
+    <tr>
+      <th>No</th>
+      <th>Unit Kerja</th>
+      <th>Nama Aplikasi/Layanan</th>
+      <th>Deskripsi/Fungsi Layanan</th>
+      <th>Proses Bisnis Yang Didukung</th>
+      <th>Pemilik Proses Bisnis</th>
+      <th>Target Pengguna Utama</th>
+      <th>Fitur Layanan</th>
+      <th>Data Input</th>
+      <th>Data Output</th>
+      <th>Kebutuhan Integrasi Dengan Sistem Lain</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center; vertical-align:top;">1</td>
+      <td style="vertical-align:top;">Bagian Tata Usaha Sekretariat Jenderal (Biro Umum)</td>
+      <td style="vertical-align:top;">Aplikasi SiTrack (Sistem Informasi Administrasi &amp; Tracking Persuratan TU Sekjen Kemnaker RI)</td>
+      <td style="vertical-align:top;">Layanan elektronik berbasis web untuk penatausahaan naskah dinas dua lajur (Lajur Tindak Lanjut/Penandatanganan dan Lajur Disposisi), manajemen penomoran otomatis 16 jenis naskah dinas, pelacakan status berkas berbasis QR Code secara <i>real-time</i>, notifikasi progres otomatis via WhatsApp Official, serta serah terima berkas digital (<i>Digital Handover</i>).</td>
+      <td style="vertical-align:top;">Pelayanan tata persuratan dinas, pengendalian alur paraf dan tanda tangan pimpinan, pendistribusian disposisi Sekretaris Jenderal, serta pengarsipan buku register nomor naskah dinas.</td>
+      <td style="vertical-align:top;">Bagian Tata Usaha Sekretariat Jenderal (TU Sekjen, Staf Ahli Menteri, dan Staf Khusus Menteri), Biro Umum</td>
+      <td style="vertical-align:top;">
+        1. Super Admin &amp; Admin Operator TU Sekjen (Pengelola)<br>
+        2. Kasubbag TU Sekjen &amp; Sekretaris Jenderal (Verifikator &amp; Pimpinan)<br>
+        3. Unit Kerja Pengolah / Pemohon di Lingkungan Kemnaker RI (Penerima Layanan)
+      </td>
+      <td style="vertical-align:top;">
+        1. Autentikasi &amp; Keamanan Hak Akses Berjenjang (RBAC 5 Peran)<br>
+        2. Dashboard Pusat Komando &amp; Statistik Persuratan Harian<br>
+        3. Portal Publik Pelacakan Resi (<i>Tracking</i>) &amp; Pengajuan Surat Mandiri<br>
+        4. Manajemen Penomoran Otomatis 16 Jenis Naskah Dinas (Kuota Tersedia, <i>Pre-Order</i>, &amp; Reservasi)<br>
+        5. Sinkronisasi Dua Arah (<i>Pull &amp; Push</i>) Buku Register Nomor dengan Google Spreadsheet<br>
+        6. Pengelolaan Lajur Pertama: Tindak Lanjut, Paraf, &amp; Penandatanganan Pimpinan<br>
+        7. Pengelolaan Lajur Kedua: Disposisi Surat Masuk, Penunjukan Unit Koordinator, &amp; Monitoring Progres<br>
+        8. Konektivitas Relasi Surat Lintas Lajur (<i>Cross-Lane Graph</i>)<br>
+        9. Pemindai QR Code Cepat (<i>Camera/Upload/Manual</i>) untuk Update Posisi &amp; Status Berkas<br>
+        10. Cetak Standar Kedinasan (Lembar Pendamping Ber-QR &amp; Lembar Disposisi 1:1)<br>
+        11. Serah Terima Pengambilan Berkas dengan Tanda Tangan Digital (<i>Digital Signature Pad</i>)<br>
+        12. Ekstraksi Teks &amp; Pencarian Isi Dokumen PDF (<i>Deep PDF Search</i>) serta Impor/Ekspor Excel Multi-Sheet
+      </td>
+      <td style="vertical-align:top;">Metadata naskah dinas (Unit Pengirim, Tujuan, Nomor Agenda, Perihal, Tanggal Surat, Sifat/Kategori, Kode Klasifikasi Arsip), data pemohon (Nama Konseptor &amp; Nomor WhatsApp), instruksi disposisi pimpinan &amp; batas waktu (<i>due date</i>), berkas digital naskah dinas (<code>.pdf</code>, <code>.docx</code>, <code>.jpg</code>, <code>.png</code>), file Excel rekapitulasi (<code>.xlsx</code>), serta tanda tangan digital pengambil berkas.</td>
+      <td style="vertical-align:top;">Kode Resi Pelacakan unik &amp; QR Code, Nomor Naskah Dinas resmi terstandarisasi (16 Workbook), Cetakan Lembar Pendamping Naskah Dinas &amp; Lembar Disposisi Resmi, Notifikasi WhatsApp otomatis ke pemohon, Bukti Serah Terima Tanda Tangan Digital, Timeline Riwayat Pergerakan Berkas, serta Laporan Buku Register Multi-Sheet (<code>.xlsx</code> / <code>.csv</code>).</td>
+      <td style="vertical-align:top;">
+        1. WhatsApp Official Business / Meta Cloud API (Pengiriman notifikasi otomatis registrasi surat, perubahan posisi/status berkas, dan informasi dokumen siap diambil)<br>
+        2. Google Sheets / Google Drive API (<code>GoogleSpreadsheetSyncService</code> untuk sinkronisasi instan dua arah stok nomor &amp; buku register 16 jenis naskah dinas)
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table class="ttd-table">
+  <tr>
+    <td style="width: 65%;"></td>
+    <td style="width: 35%;">
+      ${jabatan_pengirim},<br><br><br>
+      ${ttd_pengirim}<br><br>
+      ${nama_pengirim}
+    </td>
+  </tr>
+</table>
+
+<div class="page-break"></div>
+
+<table class="lampiran-header">
+  <tr>
+    <td style="width: 55%;"></td>
+    <td style="width: 45%;">
+      Lampiran III Nota Dinas Kepala Biro Umum<br>
+      Nomor &nbsp;&nbsp;&nbsp;: ${nomor_naskah}<br>
+      Tanggal : 18 November 2026
+    </td>
+  </tr>
+</table>
+
+<h2>Flowchart Aplikasi SiTrack</h2>
+
+<h3>Flowchart Login &amp; Dashboard Pusat Komando Persuratan</h3>
+<table class="doc-table">
+  <thead>
+    <tr><th>No.</th><th>Kegiatan</th><th>Flowchart</th><th>Keterangan</th></tr>
+    <tr class="col-numbers"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="no-col">1</td>
+      <td class="kegiatan-col">Petugas / Pimpinan membuka aplikasi web SiTrack melalui peramban (<i>browser</i>)</td>
+      <td class="flowchart-col" rowspan="7"><img src="flowchart_1_login_dashboard.png" alt="Flowchart 1"></td>
+      <td class="ket-col">Akses melalui domain resmi aplikasi <code>https://sitrack.my.id/login</code></td>
+    </tr>
+    <tr>
+      <td class="no-col">2</td>
+      <td class="kegiatan-col">Masuk ke halaman Login dan mengisi Username serta Password</td>
+      <td class="ket-col">Halaman staf dilindungi middleware autentikasi dan enkripsi sesi</td>
+    </tr>
+    <tr>
+      <td class="no-col">3</td>
+      <td class="kegiatan-col">Pencocokan dan validasi kredensial serta pemeriksaan peran pengguna (<i>Role</i>)?</td>
+      <td class="ket-col">Validasi kredensial dan pencocokan 5 peran pengguna (<i>Super Admin, Admin TU, Staf TU, Pimpinan, Operator Scanning</i>)</td>
+    </tr>
+    <tr>
+      <td class="no-col">4</td>
+      <td class="kegiatan-col">Sistem memeriksa hak akses <i>Role-Based Access Control</i> (RBAC) pada Database SiTrack</td>
+      <td class="ket-col">Memastikan pengguna hanya mengakses modul yang sesuai dengan kewenangannya</td>
+    </tr>
+    <tr>
+      <td class="no-col">5</td>
+      <td class="kegiatan-col">Sistem memuat ringkasan metrik persuratan harian dan notifikasi dari Database Surat &amp; Log</td>
+      <td class="ket-col">Menampilkan Total Surat, Lajur Tindak Lanjut/TTD, Lajur Disposisi, serta sisa kuota Nomor Tersedia</td>
+    </tr>
+    <tr>
+      <td class="no-col">6</td>
+      <td class="kegiatan-col">Pengguna masuk ke Dashboard Pusat Komando dan memilih menu layanan persuratan</td>
+      <td class="ket-col">Pilihan menu: Penomoran Surat, Lajur Tindak Lanjut/TTD, Lajur Disposisi, Scan QR Status, atau Master Data</td>
+    </tr>
+    <tr>
+      <td class="no-col">7</td>
+      <td class="kegiatan-col">Selesai</td>
+      <td class="ket-col">Menuju ke halaman modul layanan yang dipilih oleh pengguna</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Flowchart Portal Publik: Pelacakan &amp; Pengajuan Mandiri</h3>
+<table class="doc-table">
+  <thead>
+    <tr><th>No.</th><th>Kegiatan</th><th>Flowchart</th><th>Keterangan</th></tr>
+    <tr class="col-numbers"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="no-col">1</td>
+      <td class="kegiatan-col">Pemohon / Unit Kerja membuka halaman Portal Publik SiTrack melalui peramban</td>
+      <td class="flowchart-col" rowspan="9"><img src="flowchart_2_portal_publik.png" alt="Flowchart 2"></td>
+      <td class="ket-col">Dapat diakses langsung tanpa login melalui <code>/tracking</code> atau <code>/ajukan-surat</code></td>
+    </tr>
+    <tr>
+      <td class="no-col">2</td>
+      <td class="kegiatan-col">Pemohon memilih jenis layanan publik yang dibutuhkan (Lacak Surat atau Ajukan Surat)?</td>
+      <td class="ket-col">Tersedia fitur pencarian lacak resi instan dan formulir permohonan mandiri</td>
+    </tr>
+    <tr>
+      <td class="no-col">3</td>
+      <td class="kegiatan-col">Jika <b>Lacak Surat</b>: Pemohon memasukkan Kode Tracking (mis. <code>ND-YYYYMMDD-XXX</code>) atau Nomor Agenda</td>
+      <td class="ket-col">Pencarian dilindungi parameterisasi query dan terisolasi dari data internal sensitif</td>
+    </tr>
+    <tr>
+      <td class="no-col">4</td>
+      <td class="kegiatan-col">Sistem memuat dan menampilkan Status Terkini, <i>Progress Bar</i>, dan <i>Timeline</i> Riwayat dari Database</td>
+      <td class="ket-col">Menampilkan kronologi lengkap pergerakan surat beserta waktu dan catatan verifikasi petugas</td>
+    </tr>
+    <tr>
+      <td class="no-col">5</td>
+      <td class="kegiatan-col">Jika <b>Ajukan Surat</b>: Pemohon mengisi form pengajuan, Nomor WhatsApp aktif, dan mengunggah berkas</td>
+      <td class="ket-col">Validasi keamanan tipe MIME berkas (<code>.pdf</code>, <code>.docx</code>, <code>.jpg</code>, <code>.png</code>) dengan batas maksimal 20 MB</td>
+    </tr>
+    <tr>
+      <td class="no-col">6</td>
+      <td class="kegiatan-col">Sistem mengekstrak indeks teks PDF (<i>PdfTextExtractor</i>), menerbitkan Kode Resi &amp; QR Code ke Database</td>
+      <td class="ket-col">Menyimpan data permohonan ke Database SiTrack dengan status awal <code>Diregistrasi</code></td>
+    </tr>
+    <tr>
+      <td class="no-col">7</td>
+      <td class="kegiatan-col">Sistem mengirimkan pesan WhatsApp otomatis berisi Kode Resi dan tautan pelacakan via Meta Cloud API</td>
+      <td class="ket-col">Terintegrasi dengan <code>WhatsAppService</code> melalui antrean latar belakang (<i>Redis Queue</i>)</td>
+    </tr>
+    <tr>
+      <td class="no-col">8</td>
+      <td class="kegiatan-col">Menampilkan halaman Bukti Pengajuan Berhasil beserta opsi cetak Lembar Pendamping</td>
+      <td class="ket-col">Pemohon dapat langsung mencetak Lembar Pendamping ber-QR Code untuk ditempel pada map fisik</td>
+    </tr>
+    <tr>
+      <td class="no-col">9</td>
+      <td class="kegiatan-col">Selesai</td>
+      <td class="ket-col">Proses pelacakan atau pengajuan mandiri selesai</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Flowchart Lajur Pertama: Tindak Lanjut / Penandatanganan Pimpinan &amp; Serah Terima Digital</h3>
+<table class="doc-table">
+  <thead>
+    <tr><th>No.</th><th>Kegiatan</th><th>Flowchart</th><th>Keterangan</th></tr>
+    <tr class="col-numbers"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="no-col">1</td>
+      <td class="kegiatan-col">Admin TU meregistrasi naskah pada menu <b>Data Tindak Lanjut</b> (atau memverifikasi pengajuan mandiri)</td>
+      <td class="flowchart-col" rowspan="9"><img src="flowchart_3_lajur_tindak_lanjut.png" alt="Flowchart 3"></td>
+      <td class="ket-col">Mengisi unit pengirim, perihal, konseptor, No. WA, dan permohonan tindakan (Paraf / Tanda Tangan)</td>
+    </tr>
+    <tr>
+      <td class="no-col">2</td>
+      <td class="kegiatan-col">Sistem menerbitkan Kode Tracking &amp; QR Code ke Database, lalu mencetak <b>Lembar Pendamping</b></td>
+      <td class="ket-col">Lembar kendali resmi ber-QR Code ditempelkan pada map fisik naskah dinas</td>
+    </tr>
+    <tr>
+      <td class="no-col">3</td>
+      <td class="kegiatan-col">Berkas fisik bergerak berjenjang (<code>Diperiksa TU Sekjen</code> &rarr; <code>Kasubag TU Sekjen</code> &rarr; <code>Sekjen</code>) via Scan QR</td>
+      <td class="ket-col">Pembaruan posisi dilakukan dengan memindai QR Code via kamera HP/webcam (&lt; 5 detik)</td>
+    </tr>
+    <tr>
+      <td class="no-col">4</td>
+      <td class="kegiatan-col">Sistem mengirimkan notifikasi WhatsApp otomatis ke pemohon setiap kali posisi/status berkas berubah</td>
+      <td class="ket-col">Pemohon mendapatkan informasi <i>real-time</i> mengenai posisi berkas melalui Meta Cloud API v20.0</td>
+    </tr>
+    <tr>
+      <td class="no-col">5</td>
+      <td class="kegiatan-col">Verifikasi apakah naskah dinas telah selesai diparaf dan ditandatangani oleh Pimpinan?</td>
+      <td class="ket-col">Jika terdapat koreksi/revisi tata naskah, berkas dikembalikan untuk perbaikan; jika selesai, lanjut ke penomoran</td>
+    </tr>
+    <tr>
+      <td class="no-col">6</td>
+      <td class="kegiatan-col">Admin mengalokasikan Nomor Surat Resmi dari Buku Register (16 jenis naskah) dan mengunggah PDF final</td>
+      <td class="ket-col">Sistem mengunci slot nomor menjadi <code>Terpakai (Used)</code> dan menyimpan ke Database Buku Register</td>
+    </tr>
+    <tr>
+      <td class="no-col">7</td>
+      <td class="kegiatan-col">Sistem memperbarui status menjadi <code>Selesai dan Siap Untuk Diambil</code> serta mengirim notifikasi WhatsApp</td>
+      <td class="ket-col">Mengundang perwakilan unit pengolah untuk mengambil berkas fisik di loket TU Sekjen</td>
+    </tr>
+    <tr>
+      <td class="no-col">8</td>
+      <td class="kegiatan-col">Perwakilan unit mengambil berkas dan menandatangani layar <b>Digital Signature Pad</b> pada Lembar Pendamping</td>
+      <td class="ket-col">Tanda tangan digital dan identitas pengambil tersimpan permanen di Database SiTrack sebagai bukti sah</td>
+    </tr>
+    <tr>
+      <td class="no-col">9</td>
+      <td class="kegiatan-col">Selesai</td>
+      <td class="ket-col">Status naskah berubah menjadi <code>Dokumen Sudah Diambil</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Flowchart Lajur Kedua: Pengelolaan Disposisi Surat Masuk &amp; Relasi Lintas Lajur</h3>
+<table class="doc-table">
+  <thead>
+    <tr><th>No.</th><th>Kegiatan</th><th>Flowchart</th><th>Keterangan</th></tr>
+    <tr class="col-numbers"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="no-col">1</td>
+      <td class="kegiatan-col">Admin TU masuk ke menu <b>Lajur Disposisi</b> dan menginput data surat masuk beserta unggahan berkas</td>
+      <td class="flowchart-col" rowspan="10"><img src="flowchart_4_lajur_disposisi.png" alt="Flowchart 4"></td>
+      <td class="ket-col">Mencatat instansi/unit asal, nomor surat masuk, tanggal surat, perihal, sifat surat, dan file PDF</td>
+    </tr>
+    <tr>
+      <td class="no-col">2</td>
+      <td class="kegiatan-col">Sistem mengekstrak teks PDF (<i>PDF Parser</i>) dan menyimpan data surat masuk ke Database SiTrack</td>
+      <td class="ket-col">Otomatis mengindeks isi teks lampiran PDF agar dapat dicari melalui fitur <i>Deep PDF Search</i></td>
+    </tr>
+    <tr>
+      <td class="no-col">3</td>
+      <td class="kegiatan-col">Mencetak <b>Lembar Disposisi</b> format baku 1:1 Kementerian Ketenagakerjaan untuk diajukan ke Pimpinan</td>
+      <td class="ket-col">Format cetakan presisi sesuai tata naskah dinas Sekretariat Jenderal</td>
+    </tr>
+    <tr>
+      <td class="no-col">4</td>
+      <td class="kegiatan-col">Mencatat instruksi disposisi Sekretaris Jenderal, menunjuk <b>Unit Koordinator</b>, Unit Anggota, &amp; <i>Due Date</i></td>
+      <td class="ket-col">Menyimpan penugasan multi-unit kerja (24 unit Eselon I/II/Biro/Pusat) ke Database Disposisi</td>
+    </tr>
+    <tr>
+      <td class="no-col">5</td>
+      <td class="kegiatan-col">Unit kerja menerima arahan disposisi dan melaksanakan tindak lanjut sesuai instruksi pimpinan</td>
+      <td class="ket-col">Setiap unit tujuan tercatat status tindak lanjutnya secara terpisah di panel kontrol disposisi</td>
+    </tr>
+    <tr>
+      <td class="no-col">6</td>
+      <td class="kegiatan-col">Petugas / Unit memperbarui progres pelaksanaan disposisi dan mengunggah dokumen bukti tindak lanjut</td>
+      <td class="ket-col">Mencatat perkembangan tindak lanjut secara berkala sebelum melewati <i>due date</i></td>
+    </tr>
+    <tr>
+      <td class="no-col">7</td>
+      <td class="kegiatan-col">Apakah tindak lanjut disposisi menghasilkan konsep naskah dinas keluar baru di Lajur TTD?</td>
+      <td class="ket-col">Mendukung keterlacakan penuh antara surat masuk disposisi dengan surat keluar hasil tindak lanjutnya</td>
+    </tr>
+    <tr>
+      <td class="no-col">8</td>
+      <td class="kegiatan-col">Menghubungkan surat disposisi dengan surat tindak lanjut melalui fitur <b>Relasi Surat Lintas Lajur</b></td>
+      <td class="ket-col">Membentuk graf relasi dokumen (<i>Cross-Lane Graph</i>) sehingga riwayat hulu-ke-hilir saling terhubung</td>
+    </tr>
+    <tr>
+      <td class="no-col">9</td>
+      <td class="kegiatan-col">Memperbarui status akhir surat disposisi menjadi <b>Disposisi Selesai</b> di dalam Database SiTrack</td>
+      <td class="ket-col">Seluruh histori instruksi dan waktu penyelesaian terekam untuk bahan evaluasi pimpinan</td>
+    </tr>
+    <tr>
+      <td class="no-col">10</td>
+      <td class="kegiatan-col">Selesai</td>
+      <td class="ket-col">Proses pengendalian disposisi surat masuk selesai</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Flowchart Manajemen Penomoran 16 Jenis Naskah Dinas &amp; Sinkronisasi Google Spreadsheet</h3>
+<table class="doc-table">
+  <thead>
+    <tr><th>No.</th><th>Kegiatan</th><th>Flowchart</th><th>Keterangan</th></tr>
+    <tr class="col-numbers"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="no-col">1</td>
+      <td class="kegiatan-col">Admin TU membuka menu <b>Ketersediaan Nomor</b> atau <b>Laporan Data Surat (Buku Register)</b></td>
+      <td class="flowchart-col" rowspan="9"><img src="flowchart_5_penomoran_surat.png" alt="Flowchart 5"></td>
+      <td class="ket-col">Mengelola penomoran terpusat untuk 16 jenis workbook naskah dinas (NODIN, UNDANGAN, SK, ST, SE, dll.)</td>
+    </tr>
+    <tr>
+      <td class="no-col">2</td>
+      <td class="kegiatan-col">Admin memilih jenis aksi pengelolaan penomoran naskah dinas (Kuota / Register / Sync &amp; Excel)?</td>
+      <td class="ket-col">Tersedia 3 aksi utama: Alokasi Kuota Nomor, Registrasi Nomor Surat Resmi, atau Sinkronisasi Spreadsheet/Excel</td>
+    </tr>
+    <tr>
+      <td class="no-col">3</td>
+      <td class="kegiatan-col">Jika <b>Alokasi Kuota</b>: Admin memilih jenis naskah, tahun, rentang nomor, dan status (<i>Tersedia / Pre-Order / Reservasi</i>)</td>
+      <td class="ket-col"><i>Tersedia</i>: kuota umum; <i>Pre-Order</i>: alokasi rentang nomor untuk unit kerja; <i>Reservasi</i>: kunci 1 nomor spesifik</td>
+    </tr>
+    <tr>
+      <td class="no-col">4</td>
+      <td class="kegiatan-col">Jika <b>Registrasi Nomor</b>: Admin memilih nomor urut tersedia, mengisi Kode Klasifikasi Arsip, Penandatangan, &amp; Perihal</td>
+      <td class="ket-col">Mendukung lampiran hasil scan naskah final yang telah ditandatangani (<code>.pdf</code>)</td>
+    </tr>
+    <tr>
+      <td class="no-col">5</td>
+      <td class="kegiatan-col"><code>LetterNumberService</code> menyusun format nomor surat baku secara otomatis dan mengunci status menjadi <code>Used</code></td>
+      <td class="ket-col">Contoh pembentukan nomor otomatis: <code>B-1/0908/HM.08/IX/2026</code> (anti-duplikasi nomor urut)</td>
+    </tr>
+    <tr>
+      <td class="no-col">6</td>
+      <td class="kegiatan-col">Jika <b>Sinkronisasi Spreadsheet</b>: Sistem menjalankan <code>GoogleSpreadsheetSyncService</code> (<i>Pull / Push</i> 2 Arah)</td>
+      <td class="ket-col">Menyelaraskan data nomor surat secara dua arah antara aplikasi dengan Google Sheets API</td>
+    </tr>
+    <tr>
+      <td class="no-col">7</td>
+      <td class="kegiatan-col">Jika <b>Impor/Ekspor Excel</b>: Sistem memproses unggahan template Excel atau mengunduh <b>Export Excel 16 Sheet</b></td>
+      <td class="ket-col">Menghasilkan file <code>.xlsx</code> yang berisi rekapitulasi terpisah untuk seluruh 16 jenis workbook naskah dinas sekaligus</td>
+    </tr>
+    <tr>
+      <td class="no-col">8</td>
+      <td class="kegiatan-col">Menyimpan seluruh perubahan buku register dan log audit penomoran ke dalam Database SiTrack</td>
+      <td class="ket-col">Nomor berstatus <code>Used</code> dikunci secara permanen untuk menjaga integritas audit arsip negara</td>
+    </tr>
+    <tr>
+      <td class="no-col">9</td>
+      <td class="kegiatan-col">Selesai</td>
+      <td class="ket-col">Stok nomor dan buku register terbarui secara <i>real-time</i> di Dashboard dan Portal Publik</td>
+    </tr>
+  </tbody>
+</table>
+
+<table class="ttd-table">
+  <tr>
+    <td style="width: 65%;"></td>
+    <td style="width: 35%;">
+      ${jabatan_pengirim},<br><br><br>
+      ${ttd_pengirim}<br><br>
+      ${nama_pengirim}
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

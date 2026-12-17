@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="855" viewBox="0 0 460 855">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F528F"/>
+  </marker>
+</defs>
+<rect width="460" height="855" fill="#FFFFFF"/>
+<line x1="0" y1="95" x2="460" y2="95" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="190" x2="460" y2="190" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="285" x2="460" y2="285" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="380" x2="460" y2="380" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="475" x2="460" y2="475" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="570" x2="460" y2="570" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="665" x2="460" y2="665" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="760" x2="460" y2="760" stroke="#111111" stroke-width="2"/>
+<circle cx="175" cy="47" r="24" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<rect x="105.0" y="119.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<text x="175" y="147" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">QR & Resi</text>
+<path d="M 300.0 124.0 L 300.0 160.0 A 65.0 10 0 0 0 430.0 160.0 L 430.0 124.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="124.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 128.0 A 65.0 10 0 0 0 430.0 128.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="144" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database</text>
+<text x="365" y="159" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SiTrack</text>
+<rect x="105.0" y="214.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<rect x="105.0" y="309.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 314.0 L 300.0 350.0 A 65.0 10 0 0 0 430.0 350.0 L 430.0 314.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="314.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 318.0 A 65.0 10 0 0 0 430.0 318.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="334" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Meta Cloud</text>
+<text x="365" y="349" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">API v20.0</text>
+<polygon points="175,399.0 240.0,427 175,455.0 110.0,427" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<text x="105" y="417" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111" text-anchor="end">Revisi</text>
+<text x="197" y="465" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111" text-anchor="start">Selesai</text>
+<rect x="105.0" y="499.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<text x="175" y="527" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Nomor Resmi</text>
+<path d="M 300.0 504.0 L 300.0 540.0 A 65.0 10 0 0 0 430.0 540.0 L 430.0 504.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="504.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 508.0 A 65.0 10 0 0 0 430.0 508.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="524" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database</text>
+<text x="365" y="539" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Buku Register</text>
+<rect x="105.0" y="594.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 599.0 L 300.0 635.0 A 65.0 10 0 0 0 430.0 635.0 L 430.0 599.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="599.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 603.0 A 65.0 10 0 0 0 430.0 603.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="619" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Meta Cloud</text>
+<text x="365" y="634" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">API v20.0</text>
+<rect x="105.0" y="689.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<text x="175" y="717" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Signature Pad</text>
+<path d="M 300.0 694.0 L 300.0 730.0 A 65.0 10 0 0 0 430.0 730.0 L 430.0 694.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="694.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 698.0 A 65.0 10 0 0 0 430.0 698.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="714" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database</text>
+<text x="365" y="729" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SiTrack</text>
+<rect x="100.0" y="784.0" width="150" height="46" rx="23.0" ry="23.0" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<line x1="175" y1="71" x2="175" y2="117" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="142" x2="298" y2="142" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="165" x2="175" y2="212" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="260" x2="175" y2="307" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="332" x2="298" y2="332" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="355" x2="175" y2="398" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="110,427 50,427 50,237 103,237" fill="none" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="455" x2="175" y2="497" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="522" x2="298" y2="522" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="545" x2="175" y2="592" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="617" x2="298" y2="617" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="640" x2="175" y2="687" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="712" x2="298" y2="712" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="735" x2="175" y2="782" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

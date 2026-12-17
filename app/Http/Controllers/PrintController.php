@@ -6,7 +6,10 @@ use App\Models\Letter;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Inertia\Response;
-use SimpleSoftwareIO\QrCode\Facades\QrCode;
+use BaconQrCode\Renderer\Image\SvgImageBackEnd;
+use BaconQrCode\Renderer\ImageRenderer;
+use BaconQrCode\Renderer\RendererStyle\RendererStyle;
+use BaconQrCode\Writer;
 
 class PrintController extends Controller
 {
@@ -35,7 +38,8 @@ class PrintController extends Controller
         // Tidak butuh Imagick, tidak ada request ke domain luar, dan lolos CSP img-src 'self'
         // karena data: URI dianggap sumber gambar inline, bukan request eksternal.
         $trackingUrl = url('/tracking/' . $letter->tracking_code);
-        $qrSvg = QrCode::size(200)->generate($trackingUrl);
+        $qrRenderer = new ImageRenderer(new RendererStyle(200), new SvgImageBackEnd());
+        $qrSvg = (new Writer($qrRenderer))->writeString($trackingUrl);
         $qrCodeBase64 = 'data:image/svg+xml;base64,' . base64_encode($qrSvg);
 
         // Find existing signature if available

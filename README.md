@@ -4,16 +4,17 @@ SiTrack adalah aplikasi administrasi dan tracking persuratan berbasis **Laravel 
 
 ## Stack
 
-- Laravel 11
-- PHP 8.3 FPM Alpine
-- Vue 3 + TypeScript
-- Inertia.js
-- Bootstrap 5.3 + Bootstrap Icons
-- PostgreSQL 16
-- Redis 7 (cache, session, queue)
-- Spatie Laravel Permission
-- Nginx
-- Docker Compose
+- Laravel 12
+- PHP 8.4 FPM Alpine
+- Vue 3.5 + TypeScript 5.8 + Vite 6
+- Inertia.js v2
+- Bootstrap 5.3 + Tailwind CSS 4 + Bootstrap Icons
+- PostgreSQL 17
+- Redis 8 (cache, session, queue)
+- Spatie Laravel Permission v7
+- BaconQrCode v3 (SVG QR generator)
+- Nginx 1.27 Alpine
+- Docker Compose & Node.js 22 LTS (asset build)
 
 ## Fitur utama
 
@@ -91,7 +92,7 @@ docker compose logs -f queue
 
 ## Development tanpa Docker
 
-Pastikan PHP 8.2+, Composer, Node.js 20+, PostgreSQL, dan Redis tersedia.
+Pastikan PHP 8.4+, Composer, Node.js 22+, PostgreSQL 17, dan Redis 8 tersedia.
 
 ```bash
 composer install

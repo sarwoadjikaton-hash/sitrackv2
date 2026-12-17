@@ -6,6 +6,7 @@
 
 # Windows
 Thumbs.db
+~$*
 
 # macOS
 .DS_Store
@@ -13,6 +14,7 @@ Thumbs.db
 # Backup dan archive
 *.bak
 *.backup
+*.dump
 *.zip
 *.rar
 

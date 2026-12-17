@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="665" viewBox="0 0 460 665">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F528F"/>
+  </marker>
+</defs>
+<rect width="460" height="665" fill="#FFFFFF"/>
+<line x1="0" y1="95" x2="460" y2="95" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="190" x2="460" y2="190" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="285" x2="460" y2="285" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="380" x2="460" y2="380" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="475" x2="460" y2="475" stroke="#111111" stroke-width="2"/>
+<line x1="0" y1="570" x2="460" y2="570" stroke="#111111" stroke-width="2"/>
+<circle cx="175" cy="47" r="24" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<rect x="105.0" y="119.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<polygon points="175,208.0 240.0,237 175,266.0 110.0,237" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<text x="243" y="225" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111" text-anchor="start">Valid?</text>
+<text x="103" y="229" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111" text-anchor="end">Tidak</text>
+<text x="197" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111" text-anchor="start">Iya</text>
+<rect x="105.0" y="309.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 313.0 L 300.0 351.0 A 65.0 10 0 0 0 430.0 351.0 L 430.0 313.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="313.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 317.0 A 65.0 10 0 0 0 430.0 317.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="334" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database</text>
+<text x="365" y="349" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SiTrack</text>
+<rect x="105.0" y="404.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 408.0 L 300.0 446.0 A 65.0 10 0 0 0 430.0 446.0 L 430.0 408.0 Z" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<ellipse cx="365" cy="408.0" rx="65.0" ry="10" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<path d="M 300.0 412.0 A 65.0 10 0 0 0 430.0 412.0" fill="none" stroke="#2F528F" stroke-width="2"/>
+<text x="365" y="429" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Database</text>
+<text x="365" y="444" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Surat & Log</text>
+<rect x="105.0" y="499.0" width="140" height="46" rx="7" ry="7" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<circle cx="175" cy="617" r="24" fill="#4472C4" stroke="#2F528F" stroke-width="2.5"/>
+<line x1="175" y1="71" x2="175" y2="117" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="165" x2="175" y2="207" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="110,237 55,237 55,142 103,142" fill="none" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="266" x2="175" y2="307" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="245" y1="325" x2="298" y2="325" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="300" y1="339" x2="247" y2="339" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="355" x2="175" y2="402" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="300" y1="427" x2="247" y2="427" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="450" x2="175" y2="497" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="175" y1="545" x2="175" y2="591" stroke="#2F528F" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
